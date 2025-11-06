@@ -1,0 +1,146 @@
+.bgWrap {
+  background: #111;
+  min-height: 100vh;
+  width: 100vw;
+  position: fixed;
+  top: 0; left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 0;
+}
+
+.card {
+  background: #191a1f;
+  border-radius: 16px;
+  box-shadow: 0 14px 44px rgba(0,0,0,0.72);
+  width: 360px;
+  max-width: 92vw;
+  padding: 40px 32px 28px 32px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.logoCircle {
+  width: 52px;
+  height: 52px;
+  background: linear-gradient(135deg, #3196FF, #3633F0 80%);
+  margin: 0 auto 20px auto;
+  border-radius: 50%;
+  box-shadow: 0 0 14px #3196FF, 0 0 6px #3633F0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heading {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 11px;
+  letter-spacing: 0.3px;
+}
+
+.subheading {
+  font-size: 1rem;
+  color: #ababab;
+  margin-bottom: 36px;
+  letter-spacing: 0.2px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.inputWrap {
+  position: relative;
+  margin-bottom: 1px;
+}
+
+.inputIcon {
+  position: absolute;
+  left: 12px;
+  top: 10px;
+  color: #595959;
+  font-size: 1rem;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 10px 10px 36px;
+  border: none;
+  border-radius: 8px;
+  background: #121214;
+  color: #fafafa;
+  font-size: 1rem;
+  outline: none;
+  margin-bottom: 2px;
+  letter-spacing: 0.2px;
+  transition: box-shadow 0.1s;
+}
+
+.input:focus {
+  box-shadow: 0 0 0 2px #2389e7;
+}
+
+.btn {
+  width: 100%;
+  padding: 13px;
+  border-radius: 8px;
+  background: #3196FF;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  margin-top: 5px;
+  cursor: pointer;
+  box-shadow: 0 1px 8px #3196FF22;
+  transition: background 0.15s;
+}
+
+.btn:hover {
+  background: #2672c8;
+}
+
+.orSep {
+  background: none;
+  border: none;
+  color: #444;
+  font-size: 0.89em;
+  margin: 19px 0 9px 0;
+  opacity: 0.82;
+}
+
+.socialRow {
+  display: flex;
+  gap: 10px;
+  margin-top: 7px;
+}
+
+.socialBtn {
+  flex: 1;
+  height: 40px;
+  border-radius: 8px;
+  background: #232323;
+  color: #fff;
+  border: none;
+  font-size: 1.27rem;
+  cursor: pointer;
+  box-shadow: 0 1px 7px #18181846;
+  transition: background 0.18s;
+}
+
+.socialBtn:hover {
+  background: #18181c;
+}
+
+.signupLink {
+  color: #339cf0;
+  font-weight: 500;
+  padding-left: 3px;
+  cursor: pointer;
+}

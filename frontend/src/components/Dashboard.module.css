@@ -1,0 +1,125 @@
+.bg {
+  position: fixed;
+  inset: 0;
+  background: #121212; /* dark background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.centerCard {
+  background: #232323;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.45);
+  width: 360px;
+  padding: 42px 32px;
+  text-align: center;
+}
+
+.logo {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 16px auto;
+  background: linear-gradient(135deg,#3196FF 40%,#3633F0 100%);
+  border-radius: 50%;
+  box-shadow: 0 0 10px #3196FF, 0 0 2px #3633F0;
+}
+
+.heading {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+.subheading {
+  font-size: 1rem;
+  color: #bbb;
+  margin-bottom: 30px;
+}
+
+.signup {
+  color: #339cf0;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.inputGroup {
+  position: relative;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 12px 12px 38px;
+  border: none;
+  border-radius: 8px;
+  background: #181818;
+  color: #fafafa;
+  font-size: 1rem;
+  outline: none;
+}
+
+.icon {
+  position: absolute;
+  left: 13px;
+  top: 13px;
+  color: #666;
+  font-size: 1rem;
+}
+
+.loginBtn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  background: #3196FF;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.2s;
+  box-shadow: 0 1px 6px #3196FF22;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.loginBtn:hover {
+  background: #2672c8;
+}
+
+.or {
+  color: #666;
+  margin: 12px 0 8px 0;
+  font-size: 0.85rem;
+}
+
+.socialBtns {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+  justify-content: center;
+}
+
+.social {
+  flex: 1;
+  height: 40px;
+  border-radius: 8px;
+  background: #232323;
+  color: #fff;
+  border: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+  box-shadow: 0 1px 6px #18181855;
+  transition: background 0.15s;
+}
+
+.social:hover {
+  background: #111;
+}
